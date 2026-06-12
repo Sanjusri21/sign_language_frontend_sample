@@ -1,38 +1,59 @@
-.App {
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:black;
+}
+
+.container {
   text-align: center;
+  padding: 30px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.title {
+  margin-bottom: 20px;
+  color: purple;
+  font-size: 50px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.input-box {
+  padding: 10px;
+  width: 300px;
+  font-size: 16px;
+  border-radius: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.button {
+  padding: 10px 20px;
+  background:purple;
   color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.video-container {
+  margin-top: 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.sign-container {
+  margin-top: 30px;
+}
+
+.sign-image {
+  width: 80px;
+  margin: 5px;
+  border: 1px solid black;
+}
+.chat-box {
+  margin-top: 30px;
+  padding: 10px;
+  background:white;
+  color: purple;
+  border-radius: 20px;
+  border: 5px solid purple;
+  font-size: 30px;
+}
+
+.chat-item {
+  margin-bottom: 10px;
 }
